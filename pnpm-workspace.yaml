@@ -4,10 +4,10 @@ packages:
 
 catalogs:
   typescript:
-    '@types/node': ^22.12.0
-    node-modules-inspector: ^1.2.0
-    typedoc: ^0.28.15
-    typescript: ^5.9.3
+    '@types/node': ^25.6.0
+    node-modules-inspector: ^1.4.2
+    typedoc: ^0.28.19
+    typescript: ^6.0.3
   voidzero:
     '@vitest/coverage-v8': ^4.0.16
     '@vitest/ui': ^4.0.16
